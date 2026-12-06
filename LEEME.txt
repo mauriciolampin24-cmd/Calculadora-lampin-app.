@@ -1,0 +1,19 @@
+CALCULADORA LAMPIN - APP PWA
+
+ARCHIVOS:
+- index.html: calculadora
+- manifest.json: nombre, iconos y modo de aplicación
+- sw.js: caché para usarla sin conexión
+- icon-192.png e icon-512.png: iconos Android
+
+INSTALACIÓN:
+1. Sube TODOS estos archivos a la misma carpeta de un sitio HTTPS.
+2. En Android abre la dirección de la página con Chrome.
+3. Abre el menú de Chrome (tres puntos).
+4. Elige "Instalar aplicación" o "Añadir a pantalla principal".
+5. Confirma. Busca el icono "Lampin" en la pantalla de aplicaciones.
+
+IMPORTANTE:
+- No se instala directamente abriendo index.html como archivo local.
+- Debe servirse desde HTTPS (por ejemplo, GitHub Pages).
+- Abre la página una vez con internet para que el navegador guarde los archivos.
